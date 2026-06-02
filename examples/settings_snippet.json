@@ -1,0 +1,17 @@
+{
+  "_comment": "Add this hook entry to your ~/.claude/settings.json under hooks.UserPromptSubmit. The hook fires on every user prompt and injects the MCP security reminder into context.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "_comment": "...your other UserPromptSubmit hooks...",
+            "type": "command",
+            "command": "/root/.claude/hooks/inject_mcp_security_reminder.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
